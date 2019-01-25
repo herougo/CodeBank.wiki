@@ -4,6 +4,9 @@ Welcome to the CodeBank wiki!
 
 Possible Projects
 - allow code to automatically match-up datasets / environments with algorithms
+- Google Colab queue system
+  - allow code to create a queue of experiments you would like to run
+  - keep track of weights so that you can train systems over multiple instances
 - vision
   - imagenet
   - VGGNet
