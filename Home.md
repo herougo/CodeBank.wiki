@@ -4,7 +4,7 @@ Welcome to the CodeBank wiki!
 
 [https://github.com/herougo/RomelCaultProject/wiki/Possible-Things-To-Do](https://github.com/herougo/RomelCaultProject/wiki/Possible-Things-To-Do)
 
-Possible Projects
+Possible Projects/Contributions
 - allow code to automatically match-up datasets / environments with algorithms
 - Google Colab queue system
   - allow code to create a queue of experiments you would like to run
@@ -14,16 +14,39 @@ Possible Projects
   - VGGNet
   - face dataset
   - gym
+  - instance segmentation
 - video understanding?
   - sota pose estimation
   - facial keypoints
   - instance segmentation and localization
   - activity recognition
+  - scene understanding
+- common sense
+  - reading comprehension
+  - text dependency parsing, named entity recognition
+  - inference engine
+- graphics environment
+  - functionality: 
+    - labeled normal vectors, distance, segmentations
+    - add 3D objects
+  - 3D reconstruction
+  - depth from stereo images
+- game bot
+  - computer usage
+  - entity recognition
+  - human-like clicking
+  - automating examples: Hearthstone
+- scraping data
+  - examples: job sites, 
+- code maintenance?
+  - extract functions, global variables, and classes from .py file
+  - extract function, class calls, and global variable uses from .py file
+  - convert "from codebank import *" into "from codebank.streams import DataStream; from blah.preprocessing import Tokenizer"
+  
 
 Code Bank
 - use Tensorflow best practices
 folders
-- config
 - features
 - datasets
   - download
@@ -37,14 +60,34 @@ folders
   - (RL algorithms)
 - environments (RL)
 - preprocessing
-  - augmentation
+  - image_augmentation
   - text_preprocessing
   - image_preprocessing
   - data_stream
   - batcher
 - visualize
+- training
+  - RL helpers
+  - logging
+  - experiments (management)
+- debugging
+  - (basic checking)
 - streams
 - utils
 - unsorted
 - templates
   - basic project
+    - config
+- projects
+  - (contains projects which may or may not agree with latest library updates)
+  - (should have scripts which allow you to run the functionality in separate environments)
+
+### Questions
+
+- Should early stopping functionality be wrapped around pytorch
+  - class Model, which should wrap around all functionality I think
+- Reused code
+  - datasets, models
+  - tensorflow logging and training loop
+  - templates: base config
+  - losses
