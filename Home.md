@@ -2,6 +2,8 @@ Welcome to the CodeBank wiki!
 
 # Rough Notes
 
+[https://github.com/herougo/RomelCaultProject/wiki/Possible-Things-To-Do](https://github.com/herougo/RomelCaultProject/wiki/Possible-Things-To-Do)
+
 Possible Projects
 - allow code to automatically match-up datasets / environments with algorithms
 - Google Colab queue system
