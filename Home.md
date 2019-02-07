@@ -27,8 +27,9 @@ Possible Projects/Contributions
   - inference engine
 - graphics environment
   - functionality: 
-    - labeled normal vectors, distance, segmentations
+    - labeled normal vectors, distance, segmentations with labels
     - add 3D objects
+    - stereo view
   - 3D reconstruction
   - depth from stereo images
 - game bot
@@ -42,7 +43,7 @@ Possible Projects/Contributions
 - code maintenance?
   - extract functions, global variables, and classes from .py file
   - extract function, class calls, and global variable uses from .py file
-  - convert "from codebank import *" into "from codebank.streams import DataStream; from blah.preprocessing import Tokenizer"
+  - convert "from codebank import *" into "from codebank.streams import DataStream; from codebank.preprocessing import Tokenizer"
 - basic ML
   - ensemble
   - k-fold cross validation
