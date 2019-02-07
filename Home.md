@@ -31,6 +31,8 @@ Possible Projects/Contributions
     - add 3D objects
     - stereo view
   - 3D reconstruction
+    - regular
+    - complex functionality: fur, hair dynamics
   - depth from stereo images
 - game bot
   - computer usage
