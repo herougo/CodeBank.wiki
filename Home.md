@@ -42,6 +42,9 @@ Possible Projects/Contributions
   - extract functions, global variables, and classes from .py file
   - extract function, class calls, and global variable uses from .py file
   - convert "from codebank import *" into "from codebank.streams import DataStream; from blah.preprocessing import Tokenizer"
+- basic ML
+  - ensemble
+  - k-fold cross validation
   
 
 Code Bank
@@ -68,14 +71,15 @@ folders
 - visualize
 - training
   - RL helpers
+  - (fit_generator?)
   - logging
   - experiments (management)
-- debugging
-  - (basic checking)
-- streams
 - utils
+  - debugging
+    - (basic checking)
 - unsorted
-- templates
+- templates (more for me)
+  - functionality_examples (e.g. LabelEncoding)
   - basic project
     - config
 - projects
@@ -86,6 +90,8 @@ folders
 
 - Should early stopping functionality be wrapped around pytorch
   - class Model, which should wrap around all functionality I think
+    - yes: can easily be converted, can adapt to API changes, can support multiple frameworks
+    - no: may get complicated in the future
 - Reused code
   - datasets, models
   - tensorflow logging and training loop
