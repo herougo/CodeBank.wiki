@@ -33,6 +33,7 @@ Possible Projects/Contributions
   - depth from stereo images
 - game bot
   - computer usage
+  - OCR
   - entity recognition
   - human-like clicking
   - automating examples: Hearthstone
@@ -91,9 +92,10 @@ folders
 - Should early stopping functionality be wrapped around pytorch
   - class Model, which should wrap around all functionality I think
     - yes: can easily be converted, can adapt to API changes, can support multiple frameworks
-    - no: may get complicated in the future
+    - no: may get complicated in the future, can't capture all functionality (e.g. TensorBoard configurations), less integration with other code bases which don't use it
 - Reused code
   - datasets, models
   - tensorflow logging and training loop
   - templates: base config
   - losses
+
