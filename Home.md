@@ -49,6 +49,10 @@ Possible Projects/Contributions
 - basic ML
   - ensemble
   - k-fold cross validation
+- integrating projects with different environments (e.g. Docker containers)
+  (maybe there are better ways of doing this)
+  - managing experiments
+  - matching up data feeding
   
 
 Code Bank
