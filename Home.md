@@ -101,4 +101,6 @@ folders
   - tensorflow logging and training loop
   - templates: base config
   - losses
-
+- use cases
+  - basic coding
+  - implement "pose estimation on the MS COCO dataset"
