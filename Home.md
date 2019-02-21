@@ -108,3 +108,4 @@ folders
 - use cases
   - basic coding
   - implement "pose estimation on the MS COCO dataset"
+  - implement an arbitrary research paper
