@@ -53,6 +53,8 @@ Possible Projects/Contributions
   (maybe there are better ways of doing this)
   - managing experiments
   - matching up data feeding
+- personal projects
+  - automating job search, networking, etc
   
 
 Code Bank
