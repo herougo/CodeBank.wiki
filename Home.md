@@ -55,6 +55,10 @@ Possible Projects/Contributions
   - matching up data feeding
 - personal projects
   - automating job search, networking, etc
+- other unsorted
+  - CUDA implementations
+  - search algorithms
+  - GPU-optimized
   
 
 Code Bank
