@@ -46,6 +46,7 @@ Possible Projects/Contributions
   - extract functions, global variables, and classes from .py file
   - extract function, class calls, and global variable uses from .py file
   - convert "from codebank import *" into "from codebank.streams import DataStream; from codebank.preprocessing import Tokenizer"
+  - take code and move it to the appropriate file (e.g. subclass of preprocessor)?????
 - basic ML
   - ensemble
   - k-fold cross validation
