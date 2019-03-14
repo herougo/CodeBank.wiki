@@ -61,7 +61,8 @@ Possible Projects/Contributions
 - other unsorted
   - CUDA implementations
   - search algorithms
-  - GPU-optimized
+  - GPU-compatible
+  - convert prediction into human-readable format (e.g. class, dependency parse, image, text) (should probably be part of the data loader)
   
 
 Code Bank
