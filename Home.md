@@ -48,6 +48,7 @@ Possible Projects/Contributions
   - convert "from codebank import *" into "from codebank.streams import DataStream; from codebank.preprocessing import Tokenizer"
   - take code and move it to the appropriate file (e.g. subclass of preprocessor)?????
   - given a repo folder and a class/function name, determine the import statement
+  - migrate all used CodeBank code to the local repository (copy paste)??
 - basic ML
   - ensemble
   - k-fold cross validation
