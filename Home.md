@@ -103,6 +103,9 @@ folders
 - projects
   - (contains projects which may or may not agree with latest library updates)
   - (should have scripts which allow you to run the functionality in separate environments)
+- making it interactive
+  - webcam input stream
+  - template/instruction set to easily deploy to a website
 
 ### Questions
 
