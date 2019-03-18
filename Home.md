@@ -63,6 +63,9 @@ Possible Projects/Contributions
   - search algorithms
   - GPU-compatible
   - convert prediction into human-readable format (e.g. class, dependency parse, image, text) (should probably be part of the data loader)
+- making it interactive
+  - webcam input stream
+  - template/instruction set to easily deploy to a website
   
 
 Code Bank
@@ -103,9 +106,6 @@ folders
 - projects
   - (contains projects which may or may not agree with latest library updates)
   - (should have scripts which allow you to run the functionality in separate environments)
-- making it interactive
-  - webcam input stream
-  - template/instruction set to easily deploy to a website
 
 ### Questions
 
