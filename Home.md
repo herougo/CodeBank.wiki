@@ -41,7 +41,7 @@ Possible Projects/Contributions
   - human-like clicking
   - automating examples: Hearthstone
 - scraping data
-  - examples: job sites, 
+  - examples: job sites, reddit, imgur, Google/Bing
 - code maintenance?
   - extract functions, global variables, and classes from .py file
   - extract function, class calls, and global variable uses from .py file
