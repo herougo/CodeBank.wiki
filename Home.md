@@ -39,7 +39,7 @@ Possible Projects/Contributions
   - OCR
   - entity recognition
   - human-like clicking
-  - automating examples: Hearthstone, Pokemon online, Yugioh, King of Tokyo
+  - automating examples: Hearthstone, King of Tokyo, Other Card Games
 - scraping data
   - examples: job sites, reddit, imgur, Google/Bing
 - code maintenance?
