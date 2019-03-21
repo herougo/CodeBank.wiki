@@ -128,47 +128,36 @@ folders
 
 # Game Reconstruction Rule Notes
 
-select
-
-- randomly sample: selection/zone, n
-- top card: zone, n
-- condition:
-  - attribute matching, 
-  - connectives: and, or
-- give human choice: select, n
-
-location
-
-- deck
-
-effects
-
-- type: continuous, trigger
-- conditions
-- cost
-- effect
-
-objects
-
-- entities
-  - (abilities: continuous, trigger, quick-play)
-    - requirements, cost, effect
-  - (types and attributes)
-- zones
-
-action
-
-- move: location/entity, location/entity
-- copy: location/entity/effect?, location/entity
-  (this could try to handle chains by having a chain zone)
-- target: location/entity, location/entity
-- update-attribute: entity/location, attribute, old value, new value
-- add-attribute: zone/entity/location, attribute, value
-- remove-attribute: zone/entity/location, attribute, value
-- shuffle: zone
-
-game-mechanics (list of effects)
-
-- e.g. HS: minion dies when health is <= 0, card limit
-- (handling game-specific actions (e.g. attack, draw, hero power))
-- (phases)
+- select
+  - randomly sample: selection/zone, n
+  - top card: zone, n
+  - condition:
+    - attribute matching, 
+    - connectives: and, or
+  - give human choice: select, n
+- location
+  - deck
+- effects
+  - type: continuous, trigger
+  - conditions
+  - cost
+  - effect
+- objects
+  - entities
+    - (abilities: continuous, trigger, quick-play)
+      - requirements, cost, effect
+    - (types and attributes)
+  - zones
+- action
+  - move: location/entity, location/entity
+  - copy: location/entity/effect?, location/entity
+    - (this could try to handle chains by having a chain zone)
+  - target: location/entity, location/entity
+  - update-attribute: entity/location, attribute, old value, new value
+  - add-attribute: zone/entity/location, attribute, value
+  - remove-attribute: zone/entity/location, attribute, value
+  - shuffle: zone
+- game-mechanics (list of effects)
+  - e.g. HS: minion dies when health is <= 0, card limit
+  - (handling game-specific actions (e.g. attack, draw, hero power))
+  - (phases)
