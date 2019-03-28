@@ -70,6 +70,7 @@ Possible Projects/Contributions
 - making it interactive
   - webcam input stream
   - template/instruction set to easily deploy to a website
+  - screen capture input stream
 - common sense oracle
   - handle inputs like "do cows eat hamburgers?", "can a fish walk?", "are sidewalks inside houses?"
   
