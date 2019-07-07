@@ -92,7 +92,8 @@ Pros:
 
 Cons:
 
-- less compact due to having many functions 
+- less compact due to having many functions
+  - this is a trade-off due to the focus on research and the emphasis being easy of refactoring in the future (as opposed to looking the best)
 
 
 ## Model and Trainer (Guidelines)
