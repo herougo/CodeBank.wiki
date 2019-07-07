@@ -1,6 +1,6 @@
 Welcome to the CodeBank wiki!
 
-- [Style Guide Resources](https://github.com/herougo/CodeBank/wiki/Code-Bank-Style-Guide-Resources)
+[Style Guide Resources](https://github.com/herougo/CodeBank/wiki/Code-Bank-Style-Guide-Resources)
 
 Recommended Interfaces
 
