@@ -164,7 +164,7 @@ pros:
 
 cons:
 
-- does not enforce anything yet
+- interface is too flexible
 
 
 ## Loss Functions
