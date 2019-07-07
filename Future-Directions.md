@@ -4,12 +4,12 @@
 - **extending interfaces to wrap around externally defined interfaces** (e.g. for dataset, consider each datareader implemented in allennlp and be able to convert it into an instance of the standardized Code Bank interface); this allows the collection of datasets across many repos to reuse existing implementations
   - this can also work for environments, models, and algorithms
 
-### Future Directions once a Decent Amount of Code Pointers are Collected
+### Once a Decent Amount of Code Pointers are Collected
 
 - **guideline for recommended ML code style**
 - **ML Cheatsheet for various ML functionality**
 
-### Considered Once Code Collection is Large Enough and There is Reasonable Demand
+### Once Code Collection is Large Enough and There is Reasonable Demand
 
 - **search engine for code**
 - **maintaining a large ML repo** (like allennlp) with its own internal implementations of vectorizers and other modules
