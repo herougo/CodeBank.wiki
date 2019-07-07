@@ -34,8 +34,9 @@ To implement a data loader for a new dataset, implement the following:
 Consider the following.
 
 ```python
+from codebank.common.guidelines import AbstractDatasetProblemGuideline, DatasetProblemGuideline
 
-def MyAbstractDatasetProblem:  # follows AbstractDatasetProblemGuideline
+class MyAbstractDatasetProblem:  # follows AbstractDatasetProblemGuideline
   urls = {} # dict mapping file_name to url
   disk_size = None
   description = None
