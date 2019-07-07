@@ -2,7 +2,7 @@
 
 Some interfaces can be diverse and complicated (ie models, data loaders) and one of the main goals of this repository is to gather code in a general way that makes future refactoring easier. It is hard to propose a single interface that works for every use case, and the final interface decisions also depend on who will actually use this repository. For now, one can use "guideline interfaces". 
 
-Guideline interfaces are stub classes you can imitate and do not make restrictions on how your class should work. Since the interface does not restrict, you can inherit from another class at the same time and there wouldn't be any conflicts.
+Guideline interfaces are stub classes you can imitate and do not make restrictions on how your class should work. Since the interface does not restrict, you can inherit from another class at the same time and there wouldn't be any conflicts. In fact, it is recommended to inherit from a popular interface to be compatible with more code (e.g. allennlp model, torch.data.IterableDataset)
 
 ```python
 class PytorchModelGuideline:
@@ -21,6 +21,10 @@ Pros
 
 - implementing the recommended functions makes it easy to refactor in the future (e.g. convert into other formats such as the tensor2tensor model, allennlp model, etc.)
 - built-in sanity_check function which can test whether all recommended functionality works and the class can be converted into other formats
+
+Cons
+
+- Does not restrict
 
 ## Dataset and Data Loader (Guidelines)
 
