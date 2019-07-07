@@ -1,8 +1,14 @@
 Welcome to the CodeBank wiki!
 
 - [Style Guide Resources](https://github.com/herougo/CodeBank/wiki/Code-Bank-Style-Guide-Resources)
+
+Recommended Interfaces
+
 - [Recommended Interfaces (When Using pytorch)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Recommended-Interfaces-for-Pytorch)
 - (in progress) [Recommended Interfaces (When Using tensorflow)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Recommended-Interfaces-for-Tensorflow)
+
+How to Contribute Code Directly
+
 - [How to Contribute to Code Bank Directly (When Using pytorch)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Direct-Contribution-with-Pytorch)
 - (in progress) [How to Contribute to Code Bank Directly (When Using tensorflow)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Direct-Contribution-with-Tensorflow)
 
