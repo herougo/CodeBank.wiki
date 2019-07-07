@@ -1,10 +1,10 @@
 ### To Do
 
-- [] tensorflow contribution doc
+- [ ] tensorflow contribution doc
 - general contribution docs
-  - [] preprocessing
-  - [] problem solutions
-- [] adapting existing repos docs
+  - [ ] preprocessing
+  - [ ] problem solutions
+- [ ] adapting existing repos docs
 ```python
 class TorchvisionWrapper:
   def __init__(self):
