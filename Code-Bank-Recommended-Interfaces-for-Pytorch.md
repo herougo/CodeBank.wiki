@@ -2,7 +2,7 @@
 
 Some interfaces can be diverse and complicated (ie models, data loaders) and one of the main goals of this repository is to gather code in a general way that makes future refactoring easier. It is hard to propose a single interface that works for every use case, and the final interface decisions also depend on who will actually use this repository. For now, one can use "guideline interfaces". 
 
-Guideline interfaces are base classes you can inherit from (or simply just imitate) and do not make restrictions on how your class should work. Since the interface does not restrict, you can inherit from another class at the same time and there wouldn't be any conflicts.
+Guideline interfaces are stub classes you can imitate and do not make restrictions on how your class should work. Since the interface does not restrict, you can inherit from another class at the same time and there wouldn't be any conflicts.
 
 ```python
 class PytorchModelGuideline:
