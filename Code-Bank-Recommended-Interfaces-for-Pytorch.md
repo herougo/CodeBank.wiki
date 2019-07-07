@@ -139,9 +139,10 @@ class MyModel:  # follows PytorchModelGuideline
 
 @pytorch_registry.register_trainer('my_model/my_trainer')
 class MyTrainer: # follows PytorchTrainerGuideline
+  losses = []
+  optimizers = []
   def __init__(self, model, data_loader, config, callbacks):
     super(MyTrainer, self).__init__(model, data, config=None, callbacks=None)
-  def batch_loss(self, batch):
   def train_step(self): pass
   def train_epoch(self): pass
   def learn(self): pass
