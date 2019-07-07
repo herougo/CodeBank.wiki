@@ -1,6 +1,4 @@
-# Recommended Interface (for pytorch)
-
-# Important Notes:
+## Important Notes:
 
 Some interfaces can be diverse and complicated (ie models, data loaders) and one of the main goals of this repository is to gather code in a general way that makes future refactoring easier. It is hard to propose a single interface that works for every use case, and the final interface decisions also depend on who will actually use this repository. For now, one can use "guideline interfaces". 
 
