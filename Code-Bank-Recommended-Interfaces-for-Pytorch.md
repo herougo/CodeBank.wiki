@@ -146,10 +146,6 @@ trainer_sanity_check(trainer)
 trainer.train()
 ```
 
-```python
-
-```
-
 You can run model_sanity_check(model) to automatically check if the model is in the ideal format (e.g. are any missing methods or maybe the model cannot be converted properly to other formats (e.g. allennlp model)).
 
 pros:
