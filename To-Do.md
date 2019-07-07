@@ -14,5 +14,5 @@ class TorchvisionWrapper:
       raise ValueError('missing torchvision: try pip install ...')
 ```
 - interface conversion (models and data readers)
-  - allennlp
-  - tensor2tensor
+  - [ ] allennlp
+  - [ ] tensor2tensor
