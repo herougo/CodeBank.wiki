@@ -1,6 +1,6 @@
 To Contribute to Code Bank directly, follow the recommended [interface](https://github.com/herougo/CodeBank/wiki/Code-Bank-Recommended-Interfaces-for-Pytorch) and put the code in the appropriate location.
 
-# Where to Put Code
+## Where to Put Code
 
 ### Dataset and Data Loader
 
