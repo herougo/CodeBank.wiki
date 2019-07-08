@@ -10,5 +10,4 @@ Why Maintain This?
 - improve searchability of this functionality
 - help improve awareness of what functionality exists and how it is implemented
   - this can also help maintainers of Code Bank design the architecture/interfaces
-- bring awareness to more projects where finding existing code is particularly difficult
-
+- bring awareness to more projects where finding existing code is particularly difficult (e.g. niche projects like general game playing)
