@@ -2,7 +2,7 @@ Code Bank maintains a list of common (mostly ML) functionality as a Google Sheet
 
 Contributing takes only a **one-time session of 5-20 min** where you view the list of problems missing implementation references (ie missing "External Sources" column entry) and post links and/or import paths (e.g. torch.data.DataLoader) for recommended implementations.
 
-Link: [https://docs.google.com/spreadsheets/d/1hSExH0DRMA_tz8XtvAW6JTcq0eSSwdB7ALaiVUtYAis](https://docs.google.com/spreadsheets/d/1hSExH0DRMA_tz8XtvAW6JTcq0eSSwdB7ALaiVUtYAis/edit)
+Problem List Link: [https://docs.google.com/spreadsheets/d/1hSExH0DRMA_tz8XtvAW6JTcq0eSSwdB7ALaiVUtYAis](https://docs.google.com/spreadsheets/d/1hSExH0DRMA_tz8XtvAW6JTcq0eSSwdB7ALaiVUtYAis/edit)
 
 Why Maintain This?
 
