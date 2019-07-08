@@ -1,10 +1,10 @@
 Welcome to the CodeBank wiki!
 
-[Style Guide Resources](https://github.com/herougo/CodeBank/wiki/Code-Bank-Style-Guide-Resources)
+Main
 
-[Proposed Workflow](https://github.com/herougo/CodeBank/wiki/Proposed-Workflow)
-
-[Personal Projects of Interest](https://github.com/herougo/CodeBank/wiki/Personal-Projects-of-Interest)
+- [Style Guide Resources](https://github.com/herougo/CodeBank/wiki/Code-Bank-Style-Guide-Resources)
+- [Proposed Workflow](https://github.com/herougo/CodeBank/wiki/Proposed-Workflow)
+- [List of Problems](https://github.com/herougo/CodeBank/wiki/List-of-Problems)
 
 Recommended Interfaces
 
@@ -16,6 +16,8 @@ How to Contribute Code Directly
 - [How to Contribute to Code Bank Directly (When Using pytorch)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Direct-Contribution-with-Pytorch)
 - (in progress) [How to Contribute to Code Bank Directly (When Using tensorflow)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Direct-Contribution-with-Tensorflow)
 
-[To Do](https://github.com/herougo/CodeBank/wiki/To-Do)
+Other
 
-[Rough Notes](https://github.com/herougo/CodeBank/wiki/Rough-Notes)
+- [Personal Projects of Interest](https://github.com/herougo/CodeBank/wiki/Personal-Projects-of-Interest)
+- [To Do](https://github.com/herougo/CodeBank/wiki/To-Do)
+- [Rough Notes](https://github.com/herougo/CodeBank/wiki/Rough-Notes)
