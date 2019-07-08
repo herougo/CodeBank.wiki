@@ -20,7 +20,7 @@
 - **automatically setting up pipelines**
 ```python
   model = setup_model('deepqlearning', 'cartpole', framework='pytorch', pretrained=False)
-  trainer.train()
+  model.train(n_episodes=1_000)
   for envs in env_registry:
       for rl_alg in rl_alg_registry:
           trainer.train()
