@@ -4,7 +4,7 @@ Here are some personal projects of interest. Most of them are large and complex 
 
 Includes:
   - Music Processing
-  - Code Manipulation
+  - (Python) Code Manipulation
   - Game Code Reconstruction
   - Video Game Graphics Reconstruction
   - Game Bot
@@ -24,7 +24,7 @@ This project is about collecting processing functions based in music theory. To 
 By the end of the parsing, the song could be represented by a collection of fundamental ideas for the song (core motifs, general structure, etc) as well as the methodology for the changing the motifs; the AI can take this parsed song as input and train sub-modules to do each task separately. That way, the sub-modules can generate content which can then be combined into a full piece.
 Furthermore, these parsing algorithms can be used to build collections of music structures such as chord progressions, LH piano patterns, etc Collecting hand-crafted (theory-based) features for music could also help with generating good melodies (along with suitable chord progressions)."
 
-### Code Manipulation
+### (Python) Code Manipulation
 
 This project is about collecting various helper functions which can automatically read/modify python code. As an example, given python source code as text, determine what dependencies are missing. These helper functions can allow for programmers to write simple scripts for productivity if such situations arise. This also opens up possibility for improving search of collected Code Bank code and automatically refactoring and adapting new code into unified interfaces.
 
