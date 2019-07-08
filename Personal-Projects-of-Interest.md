@@ -1,5 +1,3 @@
-## Personal Projects of Interest
-
 Here are some personal projects of interest. Most of them are large and complex and it would take too much time for me to them all on my own. Over the course of developing Code Bank and collecting code, I'd like to learn more about their progress and collect useful code along the way so I can eventually end up with reasonable solutions for each. 
 
 Includes:
