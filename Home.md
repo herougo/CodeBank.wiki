@@ -2,6 +2,8 @@ Welcome to the CodeBank wiki!
 
 [Style Guide Resources](https://github.com/herougo/CodeBank/wiki/Code-Bank-Style-Guide-Resources)
 
+[Proposed Workflow](https://github.com/herougo/CodeBank/wiki/Proposed-Workflow)
+
 Recommended Interfaces
 
 - [Recommended Interfaces (When Using pytorch)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Recommended-Interfaces-for-Pytorch)
