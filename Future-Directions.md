@@ -13,6 +13,7 @@
 
 - **search engine for code**
 - **maintaining a large ML repo** (like allennlp) with its own internal implementations of vectorizers and other modules
+- **be able to submit code with a link to the problem it solves**
 
 ### Complex Future Directions
 
