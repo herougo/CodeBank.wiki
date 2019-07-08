@@ -34,18 +34,18 @@ Given a POMDP, reconstruct a suitable state space and transition function in dis
 
 Be able to play a role-playing game with 3D graphics, and reconstruct the 3D graphics (for simplicity, this can start with characters). This includes details like skeletons, 3D shape, textures, etc. It does not necessarily need to capture animation patterns such as walking (just the skeleton). One advantage with this formulation is that the agent has the ability to walk around and get as many views on a particular object as it needs (why I chose video game over video).
 
-# Game Bot
+### Game Bot
 
 On a tangent to general game playing, the goal with this project is to have an agent whose sole purpose is to effectively play as many games as it can. Whether it relies on hand-crafted heuristics or pure RL doesn't matter. I find this interesting because it can serve as an "expert player" for imitation learning and demonstrate the limits of what is possible today in computer game-playing.
 
-# Common Sense Oracle
+### Common Sense Oracle
 
 An agent whose sole purpose is to be the state-of-the-art in answering common sense questions (e.g. "What colour is the sky?").
 
-# Program Induction
+### Program Induction
 
 Inductive logic programming has a setup similar to machine learning with positive examples + negative examples + background knowledge being given and the machine must determine hypothesis as a logical program which satisfies the conditions. I'm particularly interested in this because the area isn't well known, yet the idea behind constructing logic program solutions attempts to determine the correct hypothesis, as opposed to a NN approximation, for a subset of problems where that can reasonably be done by a computer. I haven't seen much progress in terms of applications of ILP beyond Microsoft Excel cell completion. There are many different interesting problems I thought of for this including generating a compiler given [code, parse tree] examples as well as generating a simple algebra solver given example math problem steps. It is also directly related to video game code reconstruction.
 
-# Association Rule Learning and Automated Feature Engineering
+### Association Rule Learning and Automated Feature Engineering
 
 Given an arbitrary dataset, automatically propose useful features or patterns in the data. For example, the apriori algorithm is an association rule learning method to highlight general trends in a database (e.g. buying cereal => buying milk). This can also include recognizing patterns like feature 1 being equal to feature2 * feature3. A useful proposed feature could be the predicate (feature1 == 1 or feature2 == 4) if, for 60% of the data, this feature is sufficient to achieve 100% accuracy.
