@@ -4,6 +4,8 @@ Welcome to the CodeBank wiki!
 
 [Proposed Workflow](https://github.com/herougo/CodeBank/wiki/Proposed-Workflow)
 
+[Personal Projects of Interest](https://github.com/herougo/CodeBank/wiki/Personal-Projects-of-Interest)
+
 Recommended Interfaces
 
 - [Recommended Interfaces (When Using pytorch)](https://github.com/herougo/CodeBank/wiki/Code-Bank-Recommended-Interfaces-for-Pytorch)
