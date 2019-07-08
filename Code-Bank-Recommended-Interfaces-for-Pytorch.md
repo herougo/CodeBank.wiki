@@ -24,7 +24,7 @@ Pros
 
 Cons
 
-- interface is too flexible
+- interface is too flexible, though this should be made up for with the sanity_check functions
 
 ## Dataset and Data Loader (Guidelines)
 
@@ -99,7 +99,6 @@ Cons:
 
 - less compact due to having many functions
   - this is a trade-off due to the focus on research and the emphasis being easy of refactoring in the future (as opposed to looking the best)
-- interface is too flexible
 
 
 ## Model and Trainer (Guidelines)
@@ -164,8 +163,6 @@ pros:
 - callbacks is a generalization, which can be used for logging, checkpoint saving, etc
 
 cons:
-
-- interface is too flexible
 
 
 ## Loss Functions
