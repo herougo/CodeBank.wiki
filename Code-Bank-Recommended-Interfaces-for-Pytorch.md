@@ -222,3 +222,7 @@ class MyEnv(gym.core.Env):
 ```
 
 pros: used by OpenAI and tensor2tensor
+
+## Traditional ML Features, Helper Functions, Dataset Baselines
+
+Submit to the unsorted folder for now.
