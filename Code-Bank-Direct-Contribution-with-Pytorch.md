@@ -23,3 +23,7 @@ To contribute to Code Bank directly, follow the recommended [interface](https://
 ### Environment
 
 - put in the codebank/envs folder in its own file
+
+### Traditional ML Features, Helper Functions, Dataset Baselines
+
+Submit to the unsorted folder for now.
