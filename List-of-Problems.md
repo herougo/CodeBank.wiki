@@ -6,7 +6,7 @@ Problem List Link: [https://docs.google.com/spreadsheets/d/1hSExH0DRMA_tz8XtvAW6
 
 Why Maintain This?
 
-- keep track of common ML functionality as well as well as references/pointers to existing implementations
+- keep track of common ML functionality as well as references/pointers to existing implementations
 - improve searchability of this functionality
 - help improve awareness of what functionality exists and how it is implemented
   - this can also help maintainers of Code Bank design the architecture/interfaces
