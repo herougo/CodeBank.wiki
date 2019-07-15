@@ -1,8 +1,8 @@
 ## Important Notes:
 
-Some interfaces can be diverse and complicated (ie models, data loaders) and one of the main goals of this repository is to gather code in a general way that makes future refactoring easier. It is hard to propose a single interface that works for every use case, and the final interface decisions also depend on who will actually use this repository. For now, one can use "guideline interfaces". 
+Some interfaces can be diverse and complicated (ie models, data loaders) and one of the main goals of this repository is to gather code in a general way that makes future refactoring easier. It is hard to propose a single interface that works for every use case, and the final interface decisions also depend on who will end up using this repository. For now, one can use "guideline interfaces". 
 
-Guideline interfaces are stub classes you can imitate and do not make restrictions on how your class should work. Since the interface does not restrict, you can inherit from another class at the same time and there wouldn't be any conflicts. In fact, it is recommended to inherit from a popular interface to be compatible with more code (e.g. allennlp model, torch.data.IterableDataset)
+Guideline interfaces are stub classes you can imitate and do not make restrictions on how your class should work. Since the interface does not restrict, you can inherit from another class at the same time and there wouldn't be any conflicts. In fact, it is recommended to inherit from a popular interface to be compatible with more code (e.g. allennlp model, torch.data.IterableDataset).
 
 ```python
 class PytorchModelGuideline:
@@ -107,15 +107,15 @@ Similar to data loading, the interfaces for models can be diverse and complicate
 
 - layers that inherit pytorch's nn.Module and implement the constructor and forward function
 - final model in the same format mentioned for the layers
-- write a model class inheriting from the base PytorchModel class
-- write a trainer class inheriting from the base PytorchTrainer class
+- write a model class which implements functions from the PytorchModelGuideline
+- write a trainer class which implements functions from the PytorchTrainerGuideline
   - you can set a default trainer for the model and a learn implementation that uses it
 
 Consider the following:
 
 ```python
 from codebank.common.guidelines import PytorchModelGuideline, PytorchTrainerGuideline
-from codebank.common.debugging import model_sanity_check, trainer_sanity_check
+from codebank.common.compatibility import model_sanity_check, trainer_sanity_check
 from codebank.common import pytorch_registry
 from torch import nn
 
@@ -153,7 +153,7 @@ trainer_sanity_check(trainer)
 trainer.train()
 ```
 
-You can run model_sanity_check(model) to automatically check if the model is in the ideal format (e.g. are any missing methods or maybe the model cannot be converted properly to other formats (e.g. allennlp model)).
+You can run `model_sanity_check(model)` to automatically check if the model is in the ideal format (e.g. are there any missing methods or maybe the model cannot be converted properly to other formats such as the allennlp model).
 
 pros:
 
@@ -200,7 +200,9 @@ class MyMetric(PytorchMetric):
   def get_metric(self, reset: bool) -> Dict[str, Any]: pass
   def reset(self) -> None:
 ```
-pros: follows same metric convention as allennlp, 
+pros:
+- follows same metric convention as allennlp
+- handles arbitrary dataset size
 
 
 ## Environment
