@@ -46,6 +46,10 @@ class MyAbstractDatasetProblem:  # follows AbstractDatasetProblemGuideline
   description = None
   citation = None
 
+  def __init__(self, transformer=None, split):
+    self.transformer = transformer
+    self.split = split
+
   def download_and_prepare(self, dir_path):
     raise NotImplementedError()
 
@@ -60,9 +64,6 @@ class MyDatasetProblem1(MyAbstractDatasetProblem):  # follows DatasetProblemGuid
   n_train_examples = None
   n_val_examples = None
   n_test_examples = None
-
-  def __init__(self, transformer=None):
-    self.transformer = transformer
 
   # recommended
   def __getitem__(self, i):
