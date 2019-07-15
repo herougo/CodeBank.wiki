@@ -6,3 +6,6 @@ To contribute to Code Bank directly, follow the recommended [interface](https://
 ### Loss Functions
 ### Metrics
 ### Environment
+### Traditional ML Features, Helper Functions, Dataset Baselines
+
+Submit to the unsorted folder for now.
