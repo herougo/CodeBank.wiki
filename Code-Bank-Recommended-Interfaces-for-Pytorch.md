@@ -211,7 +211,8 @@ pros:
 Inherit from the [Env class](https://github.com/openai/gym/blob/master/gym/core.py) from the gym library. Here's a stub outlining the methods you may need to implement.
 
 ```python
-@pytorch.register_loss('my_metric')
+from codebank.common import registry
+@registry.register_env('my_env')
 class MyEnv(gym.core.Env):
   def __init__(self): pass
   def seed(self, seed=None): pass
