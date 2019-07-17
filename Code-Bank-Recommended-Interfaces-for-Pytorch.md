@@ -211,6 +211,7 @@ pros:
 Inherit from the [Env class](https://github.com/openai/gym/blob/master/gym/core.py) from the gym library. Here's a stub outlining the methods you may need to implement.
 
 ```python
+import gym
 from codebank.common import registry
 @registry.register_env('my_env')
 class MyEnv(gym.core.Env):
