@@ -46,7 +46,7 @@ class MyAbstractDatasetProblem:  # follows AbstractDatasetProblemGuideline
   description = None
   citation = None
 
-  def __init__(self, transformer=None, split):
+  def __init__(self, split, transformer=None):
     self.transformer = transformer
     self.split = split
 
