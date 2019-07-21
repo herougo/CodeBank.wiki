@@ -128,7 +128,7 @@ class MyNet(nn.Module):
 
 @pytorch_registry.register_model('my_model')
 class MyModel:  # follows PytorchModelGuideline
-  disk_size = None
+  disk_size = None  # optional
   def __init__(self) -> None: pass
   def save(self, model_dir): pass
   def load(self, model_dir): pass
@@ -139,10 +139,13 @@ class MyModel:  # follows PytorchModelGuideline
 
 @pytorch_registry.register_trainer('my_model/my_trainer')
 class MyTrainer: # follows PytorchTrainerGuideline
-  losses = []
-  optimizers = []
-  def __init__(self, model, data_loader, config, callbacks):
-    super(MyTrainer, self).__init__(model, data, config=None, callbacks=None)
+  def __init__(self, model, optimizer, data_loader, config, callbacks):
+    self._model = model
+    self._optimizer = optimizer
+    self._data_loader = data_loader
+    self._config = config
+    self._callbacks = callbacks
+
   def train_step(self): pass
   def train_epoch(self): pass
   def learn(self): pass
