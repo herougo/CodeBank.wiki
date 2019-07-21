@@ -139,8 +139,9 @@ class MyModel:  # follows PytorchModelGuideline
 
 @pytorch_registry.register_trainer('my_model/my_trainer')
 class MyTrainer: # follows PytorchTrainerGuideline
-  def __init__(self, model, optimizer, data_loader, config, callbacks):
+  def __init__(self, model, optimizer, loss, data_loader, config, callbacks):
     self._model = model
+    self._loss = loss
     self._optimizer = optimizer
     self._data_loader = data_loader
     self._config = config
