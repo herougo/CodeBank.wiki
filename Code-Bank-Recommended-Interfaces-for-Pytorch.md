@@ -46,9 +46,8 @@ class MyAbstractDatasetProblem:  # follows AbstractDatasetProblemGuideline
   description = None
   citation = None
 
-  def __init__(self, split, transformer=None):
+  def __init__(self, transformer=None):
     self.transformer = transformer
-    self.split = split
 
   def download_and_prepare(self, dir_path):
     raise NotImplementedError()
@@ -78,9 +77,9 @@ class MyDatasetProblem1(MyAbstractDatasetProblem):  # follows DatasetProblemGuid
   def iter_numpy_examples(self): raise NotImplementedError()
 
   # specific to pytorch
-  def preprocess_example_pytorch(self, example): raise NotImplementedError()
-  def as_pytorch_dataset(self): raise NotImplementedError()
-  def as_pytorch_dataloader(self): raise NotImplementedError()
+  def preprocess_example_pytorch(self, example, split=TRAIN): raise NotImplementedError()
+  def as_pytorch_dataset(self, split=TRAIN): raise NotImplementedError()
+  def as_pytorch_dataloader(self, split=TRAIN, **kwargs): raise NotImplementedError()
 
 ```
 
