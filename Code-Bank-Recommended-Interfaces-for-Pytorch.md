@@ -73,8 +73,8 @@ class MyDatasetProblem1(MyAbstractDatasetProblem):  # follows DatasetProblemGuid
   def shape(self): raise NotImplementedError()
   
   # recommended numpy logic
-  def preprocess_example_numpy(self, example):  raise NotImplementedError()
-  def iter_numpy_examples(self): raise NotImplementedError()
+  def preprocess_example_numpy(self, example, split):  raise NotImplementedError()
+  def iter_numpy_examples(self, split): raise NotImplementedError()
 
   # specific to pytorch
   def preprocess_example_pytorch(self, example, split=TRAIN): raise NotImplementedError()
