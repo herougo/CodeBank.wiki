@@ -32,11 +32,11 @@ cons
 - mainly for nlp
 - highly coupled, complex architecture (ie steep learning curve to understand the whole thing)
 
-# moemen95/Pytorch-Project-Template
+### moemen95/Pytorch-Project-Template
 
 seems pretty good (recommended)
 
 minor cons
 
 - training logic is part of the agent class
-- why is the end in DQNAgent just CartPole?
+- why is the env in DQNAgent just CartPole?
