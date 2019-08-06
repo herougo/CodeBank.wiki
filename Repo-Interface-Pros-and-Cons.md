@@ -35,3 +35,8 @@ cons
 # moemen95/Pytorch-Project-Template
 
 seems pretty good (recommended)
+
+minor cons
+
+- training logic is part of the agent class
+- why is the end in DQNAgent just CartPole?
