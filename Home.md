@@ -5,6 +5,7 @@ Main
 - [Style Guide Resources](https://github.com/herougo/CodeBank/wiki/Code-Bank-Style-Guide-Resources)
 - [Proposed Workflow](https://github.com/herougo/CodeBank/wiki/Proposed-Workflow)
 - [List of Problems](https://github.com/herougo/CodeBank/wiki/List-of-Problems)
+- [Repo Interface Pros and Cons](https://github.com/herougo/CodeBank/wiki/Repo-Interface-Pros-and-Cons)
 
 Recommended Interfaces
 
