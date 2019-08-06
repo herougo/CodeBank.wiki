@@ -1,13 +1,14 @@
 ### To Do
 
 - [ ] sanity check model/dataset (3h)
-- [ ] first draft interfaces (2h)
-- [ ] update model interfaces (1h)
-- [ ] tensorflow contribution doc (1h)
-- general contribution docs
-  - [ ] how to incorporate existing code (1h)
-  - [ ] preprocessing
-  - [ ] problem solutions
+- [ ] first draft data and model interfaces (20m)
+- [ ] update documentation
+  - [ ] update model interfaces (1h)
+  - [ ] tensorflow contribution doc (1h)
+  - general contribution docs
+    - [ ] how to incorporate existing code (1h)
+    - [ ] preprocessing
+    - [ ] problem solutions
 
 not necessary
 
